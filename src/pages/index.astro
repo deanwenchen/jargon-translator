@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="Corporate Jargon Translator - Buzzword Generator" description="Translate plain English into corporate jargon and buzzwords.">
+  <section class="mb-8"><p class="text-gray-600 leading-relaxed">Translate <strong>plain English</strong> into <strong>corporate jargon</strong>. Type what you really mean, and we convert it into professional buzzwords.</p></section>
+  <section id="calculator">
+    <div class="grid sm:grid-cols-2 gap-4 mb-6">
+      <div class="bg-gray-50 rounded-lg p-4 border border-gray-200"><label class="block text-sm font-semibold text-gray-700 mb-2">Plain English</label><textarea id="inputText" rows="5" placeholder="e.g. We need to talk about this problem" class="w-full px-3 py-2 text-sm rounded-lg border border-gray-300 focus:ring-2 focus:ring-sky-500 focus:outline-none"></textarea></div>
+      <div class="bg-sky-50 rounded-lg p-4 border border-sky-200"><div class="flex items-center justify-between mb-2"><label class="text-sm font-semibold text-sky-800">Corporate Jargon</label><button id="copyBtn" class="text-xs bg-sky-600 text-white px-3 py-1 rounded-full hover:bg-sky-700">Copy</button></div><div id="outputText" class="w-full min-h-[120px] px-3 py-2 text-sm rounded-lg bg-white border border-sky-300 text-sky-900 italic">Translation will appear here...</div></div>
+    </div>
+    <button id="translateBtn" class="w-full bg-sky-600 hover:bg-sky-700 text-white font-semibold py-3 rounded-lg mb-6">Translate to Jargon</button>
+    <div class="bg-gray-50 rounded-lg p-4 border border-gray-200 mb-6"><p class="text-sm font-semibold text-gray-700 mb-3">Quick Phrases</p><div id="quickPhrases" class="flex flex-wrap gap-2"></div></div>
+  </section>
+  <section class="mt-10 mb-8">
+    <h2 class="text-2xl font-bold text-gray-800 mb-4">Common Corporate Jargon</h2>
+    <div class="overflow-x-auto"><table class="w-full text-sm text-left border border-gray-200 rounded-lg overflow-hidden"><thead class="bg-sky-50 text-sky-800"><tr><th class="px-4 py-3">Plain</th><th class="px-4 py-3">Jargon</th></tr></thead><tbody class="divide-y divide-gray-100">
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">Let us talk about this</td><td class="px-4 py-3 text-sky-700">Let us circle back and align</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">This is a problem</td><td class="px-4 py-3 text-sky-700">We have an opportunity to optimize</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">We need a new plan</td><td class="px-4 py-3 text-sky-700">We need to pivot our strategy</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">I will do it</td><td class="px-4 py-3 text-sky-700">I will take ownership and drive forward</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">That is a good idea</td><td class="px-4 py-3 text-sky-700">That is a value-add with synergies</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">Running out of time</td><td class="px-4 py-3 text-sky-700">Move fast and ship iteratively</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">Let us meet</td><td class="px-4 py-3 text-sky-700">Schedule a sync to align</td></tr>
+      <tr class="hover:bg-gray-50"><td class="px-4 py-3">Save money</td><td class="px-4 py-3 text-sky-700">Optimize our burn rate</td></tr>
+    </tbody></table></div>
+  </section>
+  <section id="faq" class="mb-8"><h2 class="text-2xl font-bold text-gray-800 mb-6">FAQ</h2><div class="space-y-4">
+    <details class="group bg-gray-50 rounded-lg border border-gray-200 open:bg-white open:shadow-sm"><summary class="cursor-pointer px-4 py-3 font-semibold text-sm">What is corporate jargon?</summary><div class="px-4 pb-4 text-sm text-gray-600"><p>Specialized vocabulary used in business environments.</p></div></details>
+    <details class="group bg-gray-50 rounded-lg border border-gray-200 open:bg-white open:shadow-sm"><summary class="cursor-pointer px-4 py-3 font-semibold text-sm">Why use jargon?</summary><div class="px-4 pb-4 text-sm text-gray-600"><p>To sound professional and convey ideas quickly.</p></div></details>
+    <details class="group bg-gray-50 rounded-lg border border-gray-200 open:bg-white open:shadow-sm"><summary class="cursor-pointer px-4 py-3 font-semibold text-sm">Is it accurate?</summary><div class="px-4 pb-4 text-sm text-gray-600"><p>Pattern matching with common translations. Humorous approximations.</p></div></details>
+    <details class="group bg-gray-50 rounded-lg border border-gray-200 open:bg-white open:shadow-sm"><summary class="cursor-pointer px-4 py-3 font-semibold text-sm">Use for real emails?</summary><div class="px-4 pb-4 text-sm text-gray-600"><p>Yes, but clear communication is often better.</p></div></details>
+    <details class="group bg-gray-50 rounded-lg border border-gray-200 open:bg-white open:shadow-sm"><summary class="cursor-pointer px-4 py-3 font-semibold text-sm">Works offline?</summary><div class="px-4 pb-4 text-sm text-gray-600"><p>Yes! All in-browser. No data sent anywhere.</p></div></details>
+  </div></section>
+  <script type="application/ld+json" is:inline>{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is corporate jargon?","acceptedAnswer":{"@type":"Answer","text":"Specialized business vocabulary."}},{"@type":"Question","name":"Why use jargon?","acceptedAnswer":{"@type":"Answer","text":"Sound professional."}},{"@type":"Question","name":"Accurate?","acceptedAnswer":{"@type":"Answer","text":"Pattern matching approximations."}},{"@type":"Question","name":"Use for emails?","acceptedAnswer":{"@type":"Answer","text":"Yes but clarity is better."}},{"@type":"Question","name":"Works offline?","acceptedAnswer":{"@type":"Answer","text":"Yes, all in-browser."}}]}</script>
+  <script is:inline define:vars={{}}>
+    (function(){
+      var D=[{p:/we need to talk about/gi,j:"we need to circle back and align on"},{p:/this is a problem/gi,j:"we have an opportunity to optimize"},{p:/we need a new plan/gi,j:"we need to pivot our strategy"},{p:/i will do it/gi,j:"i will take ownership and drive this forward"},{p:/that is a good idea/gi,j:"that is a value-add with strong synergies"},{p:/running out of time/gi,j:"need to move fast and ship iteratively"},{p:/let us meet/gi,j:"let us schedule a sync to align"},{p:/save money/gi,j:"optimize our burn rate"},{p:/think about/gi,j:"ideate on"},{p:/work together/gi,j:"leverage our synergies"},{p:/start/gi,j:"kick off"},{p:/finish/gi,j:"deliver and ship"},{p:/change/gi,j:"pivot"},{p:/idea/gi,j:"strategic initiative"},{p:/plan/gi,j:"roadmap"},{p:/help/gi,j:"add value"},{p:/use/gi,j:"leverage"},{p:/make/gi,j:"operationalize"},{p:/fix/gi,j:"remediate"},{p:/check/gi,j:"validate"},{p:/fast/gi,j:"at speed and scale"},{p:/easy/gi,j:"low-lift"},{p:/hard/gi,j:"high-complexity"},{p:/important/gi,j:"mission-critical"},{p:/team/gi,j:"cross-functional stakeholders"},{p:/goal/gi,j:"north star metric"},{p:/result/gi,j:"measurable impact"},{p:/customer/gi,j:"end user"},{p:/boss/gi,j:"key stakeholder"},{p:/meeting/gi,j:"sync"},{p:/project/gi,j:"strategic initiative"},{p:/budget/gi,j:"resource allocation"},{p:/deadline/gi,j:"drop-dead date"}];
+      var Q=["We need to talk about this problem","Let us meet to save money","I will fix this fast","That is a good idea for our team"];
+      var input=document.getElementById("inputText"),output=document.getElementById("outputText"),btn=document.getElementById("translateBtn"),copyBtn=document.getElementById("copyBtn"),qDiv=document.getElementById("quickPhrases");
+      function tr(t){var r=t;D.forEach(function(x){r=r.replace(x.p,x.j);});if(r===t)r="Let us take this offline and drill down on key deliverables to move the needle forward.";return r.charAt(0).toUpperCase()+r.slice(1);}
+      Q.forEach(function(q){var b=document.createElement("button");b.textContent=q;b.className="text-xs bg-white border border-gray-300 text-gray-700 px-3 py-1.5 rounded-full hover:bg-sky-50 hover:border-sky-300 transition-colors";b.addEventListener("click",function(){input.value=q;btn.click();});qDiv.appendChild(b);});
+      btn.addEventListener("click",function(){output.textContent=tr(input.value||"Let us circle back on this");});
+      copyBtn.addEventListener("click",function(){navigator.clipboard.writeText(output.textContent).then(function(){copyBtn.textContent="Copied!";setTimeout(function(){copyBtn.textContent="Copy";},2000);});});
+    })();
+  </script>
+</Layout>
